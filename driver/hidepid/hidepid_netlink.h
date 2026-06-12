@@ -1,0 +1,25 @@
+#ifndef __HIDEPID_NETLINK_H__
+#define __HIDEPID_NETLINK_H__
+
+#define FAMILY_NAME "GENET_HIDE_PID"
+#define FAMILY_VERSION 1
+
+enum {
+    CMD_UNSPEC,
+    CMD_ADD_PID,
+    CMD_ADD_COMM,
+    CMD_REMOVE_PID,
+    CMD_REMOVE_COMM
+};
+
+enum {
+    ATTR_UNSPEC,
+    ATTR_VALUE_PID,
+    ATTR_STR_COMM,
+    ATTR_REPLY,
+    ATTR_ERROR_MSG,
+    __ATTR_MAX,
+};
+#define ATTR_MAX (__ATTR_MAX - 1)
+
+#endif
