@@ -1,4 +1,4 @@
-KERNEL_SRC ?= /home/quannh78/Desktop/Code/project/kernel-lab/linux
+KERNEL_SRC ?= /lib/modules/$(shell uname -r)/build
 
 obj-m += hidepid.o
 
